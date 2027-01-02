@@ -473,7 +473,7 @@
 			(pintype "passive")
 			(uuid "706f55d9-aee7-464f-a953-a2ae6db7675c")
 		)
-		(model "${KICAD8_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-323.wrl"
+		(model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-323.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -784,7 +784,7 @@
 			(pintype "passive")
 			(uuid "3e243448-3661-4ddd-977c-48688eb53ccb")
 		)
-		(model "${KICAD8_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-323.wrl"
+		(model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-323.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -1095,7 +1095,7 @@
 			(pintype "passive")
 			(uuid "7ec11e30-2f2d-44ad-ad18-9c9155abb61b")
 		)
-		(model "${KICAD8_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-323.wrl"
+		(model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-323.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -1381,7 +1381,7 @@
 				)
 			)
 		)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_ebastler_marbastlib/SW_MX6C-K3NB.step"
+		(model "${MYFI_DIR}/Library.model/SW_MX6C-K3NB.step"
 			(offset
 				(xyz -5.46 -0.033 3)
 			)
@@ -1692,7 +1692,7 @@
 			(pintype "passive")
 			(uuid "187770e7-ed57-45e8-b273-be424a0771f7")
 		)
-		(model "${KICAD8_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-323.wrl"
+		(model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-323.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -2003,7 +2003,7 @@
 			(pintype "passive")
 			(uuid "cf734c25-c62a-4080-99b0-655c6cddfd91")
 		)
-		(model "${KICAD8_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-323.wrl"
+		(model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-323.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -2314,7 +2314,7 @@
 			(pintype "passive")
 			(uuid "6106bbbb-c391-4fa3-b433-0bf1cb815475")
 		)
-		(model "${KICAD8_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-323.wrl"
+		(model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-323.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -2625,7 +2625,7 @@
 			(pintype "passive")
 			(uuid "405b7459-99d3-467b-97bc-e381e70c43db")
 		)
-		(model "${KICAD8_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-323.wrl"
+		(model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-323.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -3029,7 +3029,7 @@
 				)
 			)
 		)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_ebastler_marbastlib/SW_MX6C-K3NB.step"
+		(model "${MYFI_DIR}/Library.model/SW_MX6C-K3NB.step"
 			(offset
 				(xyz -5.46 -0.033 3)
 			)
@@ -3315,7 +3315,7 @@
 				)
 			)
 		)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_ebastler_marbastlib/SW_MX6C-K3NB.step"
+		(model "${MYFI_DIR}/Library.model/SW_MX6C-K3NB.step"
 			(offset
 				(xyz -5.46 -0.033 3)
 			)
@@ -3601,7 +3601,7 @@
 				)
 			)
 		)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_ebastler_marbastlib/SW_MX6C-K3NB.step"
+		(model "${MYFI_DIR}/Library.model/SW_MX6C-K3NB.step"
 			(offset
 				(xyz -5.46 -0.033 3)
 			)
@@ -3887,7 +3887,7 @@
 				)
 			)
 		)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_ebastler_marbastlib/SW_MX6C-K3NB.step"
+		(model "${MYFI_DIR}/Library.model/SW_MX6C-K3NB.step"
 			(offset
 				(xyz -5.46 -0.033 3)
 			)
@@ -4101,7 +4101,7 @@
 			(pintype "passive")
 			(uuid "841390bd-6d51-44f4-8223-36748599b9c1")
 		)
-		(model "${KICAD8_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.wrl"
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -4387,7 +4387,7 @@
 				)
 			)
 		)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_ebastler_marbastlib/SW_MX6C-K3NB.step"
+		(model "${MYFI_DIR}/Library.model/SW_MX6C-K3NB.step"
 			(offset
 				(xyz -5.46 -0.033 3)
 			)
@@ -4791,7 +4791,7 @@
 				)
 			)
 		)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_ebastler_marbastlib/SW_MX6C-K3NB.step"
+		(model "${MYFI_DIR}/Library.model/SW_MX6C-K3NB.step"
 			(offset
 				(xyz -5.46 -0.033 3)
 			)
@@ -5102,7 +5102,7 @@
 			(pintype "passive")
 			(uuid "42511947-5544-4e19-a62c-84d89964501e")
 		)
-		(model "${KICAD8_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-323.wrl"
+		(model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-323.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -5506,7 +5506,7 @@
 				)
 			)
 		)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_ebastler_marbastlib/SW_MX6C-K3NB.step"
+		(model "${MYFI_DIR}/Library.model/SW_MX6C-K3NB.step"
 			(offset
 				(xyz -5.46 -0.033 3)
 			)
@@ -5817,7 +5817,7 @@
 			(pintype "passive")
 			(uuid "3bdd9491-ca46-4cb2-bd57-b19bc2d720c4")
 		)
-		(model "${KICAD8_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-323.wrl"
+		(model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-323.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -6128,7 +6128,7 @@
 			(pintype "passive")
 			(uuid "87f1fa78-9ac6-4d03-88c8-e5984d0e7bdb")
 		)
-		(model "${KICAD8_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-323.wrl"
+		(model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-323.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -6414,7 +6414,7 @@
 				)
 			)
 		)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_ebastler_marbastlib/SW_MX6C-K3NB.step"
+		(model "${MYFI_DIR}/Library.model/SW_MX6C-K3NB.step"
 			(offset
 				(xyz -5.46 -0.033 3)
 			)
@@ -6628,7 +6628,7 @@
 			(pintype "passive")
 			(uuid "797776b7-d7ed-4694-bf63-80deec8da875")
 		)
-		(model "${KICAD8_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.wrl"
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -6914,7 +6914,7 @@
 				)
 			)
 		)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_ebastler_marbastlib/SW_MX6C-K3NB.step"
+		(model "${MYFI_DIR}/Library.model/SW_MX6C-K3NB.step"
 			(offset
 				(xyz -5.46 -0.033 3)
 			)
@@ -7200,7 +7200,7 @@
 				)
 			)
 		)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_ebastler_marbastlib/SW_MX6C-K3NB.step"
+		(model "${MYFI_DIR}/Library.model/SW_MX6C-K3NB.step"
 			(offset
 				(xyz -5.46 -0.033 3)
 			)
@@ -7511,7 +7511,7 @@
 			(pintype "passive")
 			(uuid "ad00c2d8-c1ff-47ed-9aee-a52ed09086c9")
 		)
-		(model "${KICAD8_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-323.wrl"
+		(model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-323.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -7725,7 +7725,7 @@
 			(pintype "passive")
 			(uuid "6f2b2338-84bf-4953-8470-76698d6751ed")
 		)
-		(model "${KICAD8_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.wrl"
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -8036,7 +8036,7 @@
 			(pintype "passive")
 			(uuid "fb183e05-e4a8-4ec2-99c2-164f5e660428")
 		)
-		(model "${KICAD8_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-323.wrl"
+		(model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-323.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -8322,7 +8322,7 @@
 				)
 			)
 		)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_ebastler_marbastlib/SW_MX6C-K3NB.step"
+		(model "${MYFI_DIR}/Library.model/SW_MX6C-K3NB.step"
 			(offset
 				(xyz -5.46 -0.033 3)
 			)
@@ -8833,7 +8833,7 @@
 			(pintype "passive")
 			(uuid "9ccfd39b-76fc-4c20-9be3-223c89a3ab3c")
 		)
-		(model "${KICAD8_3DMODEL_DIR}/Button_Switch_SMD.3dshapes/SW_Push_1P1T_XKB_TS-1187A.wrl"
+		(model "${MYFI_DIR}/Library.model/SW_Push_1P1T_XKB_TS-1187A.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -9047,7 +9047,7 @@
 			(pintype "passive")
 			(uuid "d3504ced-aedd-4753-91fa-907f4367fd15")
 		)
-		(model "${KICAD8_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.wrl"
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -10018,7 +10018,7 @@
 			(pintype "power_in")
 			(uuid "c02f20c8-933f-4470-8986-34dda1cb53c2")
 		)
-		(model "${KICAD8_3DMODEL_DIR}/Package_QFP.3dshapes/LQFP-48_7x7mm_P0.5mm.wrl"
+		(model "${KICAD10_3DMODEL_DIR}/Package_QFP.3dshapes/LQFP-48_7x7mm_P0.5mm.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -10304,7 +10304,7 @@
 				)
 			)
 		)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_ebastler_marbastlib/SW_MX6C-K3NB.step"
+		(model "${MYFI_DIR}/Library.model/SW_MX6C-K3NB.step"
 			(offset
 				(xyz -5.46 -0.033 3)
 			)
@@ -10615,7 +10615,7 @@
 			(pintype "passive")
 			(uuid "278d30b6-c8d9-4856-a7e0-f25250c5f76b")
 		)
-		(model "${KICAD8_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-323.wrl"
+		(model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-323.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -11044,7 +11044,7 @@
 			(pintype "passive")
 			(uuid "8659b722-0e59-45f5-850f-af01f2632c6b")
 		)
-		(model "${KICAD8_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-323.wrl"
+		(model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-323.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -11355,7 +11355,7 @@
 			(pintype "passive")
 			(uuid "1242835b-0d38-4230-b17c-ceb5223161c0")
 		)
-		(model "${KICAD8_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-323.wrl"
+		(model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-323.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -11641,7 +11641,7 @@
 				)
 			)
 		)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_ebastler_marbastlib/SW_MX6C-K3NB.step"
+		(model "${MYFI_DIR}/Library.model/SW_MX6C-K3NB.step"
 			(offset
 				(xyz -5.46 -0.033 3)
 			)
@@ -11855,7 +11855,7 @@
 			(pintype "passive")
 			(uuid "43428ae6-f696-4539-afed-782b8195b5d2")
 		)
-		(model "${KICAD8_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.wrl"
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -12166,7 +12166,7 @@
 			(pintype "passive")
 			(uuid "9f0f3d4d-1347-4b7e-8ffb-9662029795fc")
 		)
-		(model "${KICAD8_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-323.wrl"
+		(model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-323.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -12477,7 +12477,7 @@
 			(pintype "passive")
 			(uuid "9ccf1fbf-cb56-46af-82de-a6ad67915990")
 		)
-		(model "${KICAD8_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-323.wrl"
+		(model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-323.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -12988,7 +12988,7 @@
 			(pintype "passive")
 			(uuid "30767a71-b80f-45d5-9725-20fb79a7ec8b")
 		)
-		(model "${KICAD8_3DMODEL_DIR}/Button_Switch_SMD.3dshapes/SW_Push_1P1T_XKB_TS-1187A.wrl"
+		(model "${MYFI_DIR}/Library.model/SW_Push_1P1T_XKB_TS-1187A.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -13274,7 +13274,7 @@
 				)
 			)
 		)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_ebastler_marbastlib/SW_MX6C-K3NB.step"
+		(model "${MYFI_DIR}/Library.model/SW_MX6C-K3NB.step"
 			(offset
 				(xyz -5.46 -0.033 3)
 			)
@@ -13703,7 +13703,7 @@
 			(pintype "passive")
 			(uuid "4dab4903-aa95-4d8a-8f79-697e8cb23dee")
 		)
-		(model "${KICAD8_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-323.wrl"
+		(model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-323.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -13989,7 +13989,7 @@
 				)
 			)
 		)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_ebastler_marbastlib/SW_MX6C-K3NB.step"
+		(model "${MYFI_DIR}/Library.model/SW_MX6C-K3NB.step"
 			(offset
 				(xyz -5.46 -0.033 3)
 			)
@@ -14300,7 +14300,7 @@
 			(pintype "passive")
 			(uuid "0f4a63fc-fad3-45d5-90cb-5866f74fde0e")
 		)
-		(model "${KICAD8_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-323.wrl"
+		(model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-323.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -14586,7 +14586,7 @@
 				)
 			)
 		)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_ebastler_marbastlib/SW_MX6C-K3NB.step"
+		(model "${MYFI_DIR}/Library.model/SW_MX6C-K3NB.step"
 			(offset
 				(xyz -5.46 -0.033 3)
 			)
@@ -14897,7 +14897,7 @@
 			(pintype "passive")
 			(uuid "8eafcdbc-d914-4487-8eed-4477b0c1959c")
 		)
-		(model "${KICAD8_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-323.wrl"
+		(model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-323.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -15332,17 +15332,7 @@
 			(pintype "passive")
 			(uuid "e2cdb694-b397-4d8a-b0b9-85f50d5f25e9")
 		)
-		(model "${KICAD8_3DMODEL_DIR}/Connector_USB.3dshapes/USB_C_Receptacle_HRO_TYPE-C-31-M-12.wrl"
-			(offset
-				(xyz 0 0 0)
-			)
-			(scale
-				(xyz 1 1 1)
-			)
-			(rotate
-				(xyz 0 0 0)
-			)
-		)
+		(model "${MYFI_DIR}/Library.model/CON_TYPE-C-31-M-12.step" (offset (xyz -4.47 -3.65 0.04)) (scale (xyz 1 1 1)) (rotate (xyz 0 0 0)))
 	)
 	(footprint "Diode_SMD:D_SOD-323"
 		(layer "F.Cu")
@@ -15643,7 +15633,7 @@
 			(pintype "passive")
 			(uuid "86f7f5c3-21de-4542-bb62-cfab44082de4")
 		)
-		(model "${KICAD8_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-323.wrl"
+		(model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-323.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -15929,7 +15919,7 @@
 				)
 			)
 		)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_ebastler_marbastlib/SW_MX6C-K3NB.step"
+		(model "${MYFI_DIR}/Library.model/SW_MX6C-K3NB.step"
 			(offset
 				(xyz -5.46 -0.033 3)
 			)
@@ -16215,7 +16205,7 @@
 				)
 			)
 		)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_ebastler_marbastlib/SW_MX6C-K3NB.step"
+		(model "${MYFI_DIR}/Library.model/SW_MX6C-K3NB.step"
 			(offset
 				(xyz -5.46 -0.033 3)
 			)
@@ -16501,7 +16491,7 @@
 				)
 			)
 		)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_ebastler_marbastlib/SW_MX6C-K3NB.step"
+		(model "${MYFI_DIR}/Library.model/SW_MX6C-K3NB.step"
 			(offset
 				(xyz -5.46 -0.033 3)
 			)
@@ -16812,7 +16802,7 @@
 			(pintype "passive")
 			(uuid "fc50573b-a9f2-415e-8322-2f398e8158b5")
 		)
-		(model "${KICAD8_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-323.wrl"
+		(model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-323.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -17123,7 +17113,7 @@
 			(pintype "passive")
 			(uuid "a595c6ea-1c68-4b3e-a6c4-da0f642d69ba")
 		)
-		(model "${KICAD8_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-323.wrl"
+		(model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-323.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -17409,7 +17399,7 @@
 				)
 			)
 		)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_ebastler_marbastlib/SW_MX6C-K3NB.step"
+		(model "${MYFI_DIR}/Library.model/SW_MX6C-K3NB.step"
 			(offset
 				(xyz -5.46 -0.033 3)
 			)
@@ -17720,7 +17710,7 @@
 			(pintype "passive")
 			(uuid "e7e15f5c-d272-49f2-be83-9be5620d548c")
 		)
-		(model "${KICAD8_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-323.wrl"
+		(model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-323.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -17934,7 +17924,7 @@
 			(pintype "passive")
 			(uuid "1682c277-e1a6-40a3-9502-fada31b662b2")
 		)
-		(model "${KICAD8_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.wrl"
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -18220,7 +18210,7 @@
 				)
 			)
 		)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_ebastler_marbastlib/SW_MX6C-K3NB.step"
+		(model "${MYFI_DIR}/Library.model/SW_MX6C-K3NB.step"
 			(offset
 				(xyz -5.46 -0.033 3)
 			)
@@ -18531,7 +18521,7 @@
 			(pintype "passive")
 			(uuid "54471c66-857d-4459-8576-3b7af6809c92")
 		)
-		(model "${KICAD8_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-323.wrl"
+		(model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-323.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -18817,7 +18807,7 @@
 				)
 			)
 		)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_ebastler_marbastlib/SW_MX6C-K3NB.step"
+		(model "${MYFI_DIR}/Library.model/SW_MX6C-K3NB.step"
 			(offset
 				(xyz -5.46 -0.033 3)
 			)
@@ -19128,7 +19118,7 @@
 			(pintype "passive")
 			(uuid "b2100ea7-2070-495f-ac1c-5972a7c1b0fa")
 		)
-		(model "${KICAD8_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-323.wrl"
+		(model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-323.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -19439,7 +19429,7 @@
 			(pintype "passive")
 			(uuid "6a1caf68-9ad6-42c6-87c8-d8525df451f4")
 		)
-		(model "${KICAD8_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-323.wrl"
+		(model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-323.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -19843,7 +19833,7 @@
 				)
 			)
 		)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_ebastler_marbastlib/SW_MX6C-K3NB.step"
+		(model "${MYFI_DIR}/Library.model/SW_MX6C-K3NB.step"
 			(offset
 				(xyz -5.46 -0.033 3)
 			)
@@ -20129,7 +20119,7 @@
 				)
 			)
 		)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_ebastler_marbastlib/SW_MX6C-K3NB.step"
+		(model "${MYFI_DIR}/Library.model/SW_MX6C-K3NB.step"
 			(offset
 				(xyz -5.46 -0.033 3)
 			)
@@ -20356,7 +20346,7 @@
 			(pintype "passive")
 			(uuid "2fe64439-6149-47f1-b1cf-6b227b225c10")
 		)
-		(model "${KICAD8_3DMODEL_DIR}/Fuse.3dshapes/Fuse_1206_3216Metric.wrl"
+		(model "${KICAD10_3DMODEL_DIR}/Fuse.3dshapes/Fuse_1206_3216Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -20642,7 +20632,7 @@
 				)
 			)
 		)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_ebastler_marbastlib/SW_MX6C-K3NB.step"
+		(model "${MYFI_DIR}/Library.model/SW_MX6C-K3NB.step"
 			(offset
 				(xyz -5.46 -0.033 3)
 			)
@@ -20953,7 +20943,7 @@
 			(pintype "passive")
 			(uuid "9d7b41ad-5aca-4106-a88f-113972790acd")
 		)
-		(model "${KICAD8_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-323.wrl"
+		(model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-323.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -21264,7 +21254,7 @@
 			(pintype "passive")
 			(uuid "31d80635-24f7-41d2-a461-774a830e095c")
 		)
-		(model "${KICAD8_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-323.wrl"
+		(model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-323.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -21550,7 +21540,7 @@
 				)
 			)
 		)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_ebastler_marbastlib/SW_MX6C-K3NB.step"
+		(model "${MYFI_DIR}/Library.model/SW_MX6C-K3NB.step"
 			(offset
 				(xyz -5.46 -0.033 3)
 			)
@@ -21861,7 +21851,7 @@
 			(pintype "passive")
 			(uuid "82f97e55-1ade-4ea7-8611-2b91812c14a2")
 		)
-		(model "${KICAD8_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-323.wrl"
+		(model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-323.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -22075,7 +22065,7 @@
 			(pintype "passive")
 			(uuid "809db8ef-f6f6-4f05-91a7-ed12a3765631")
 		)
-		(model "${KICAD8_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.wrl"
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -22289,7 +22279,7 @@
 			(pintype "passive")
 			(uuid "1921d767-7e01-4325-b74a-450783c61d8b")
 		)
-		(model "${KICAD8_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.wrl"
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -22575,7 +22565,7 @@
 				)
 			)
 		)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_ebastler_marbastlib/SW_MX6C-K3NB.step"
+		(model "${MYFI_DIR}/Library.model/SW_MX6C-K3NB.step"
 			(offset
 				(xyz -5.46 -0.033 3)
 			)
@@ -22861,7 +22851,7 @@
 				)
 			)
 		)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_ebastler_marbastlib/SW_MX6C-K3NB.step"
+		(model "${MYFI_DIR}/Library.model/SW_MX6C-K3NB.step"
 			(offset
 				(xyz -5.46 -0.033 3)
 			)
@@ -23142,7 +23132,7 @@
 			(pintype "power_in")
 			(uuid "57fb443c-79dd-4217-aae9-19f22b4ada33")
 		)
-		(model "${KICAD8_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23-3.wrl"
+		(model "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23-3.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -23356,7 +23346,7 @@
 			(pintype "passive")
 			(uuid "06c1c717-d066-4f26-b555-5d22607e6764")
 		)
-		(model "${KICAD8_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.wrl"
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -23667,7 +23657,7 @@
 			(pintype "passive")
 			(uuid "883cb898-31c9-4662-9a72-a559de18f85b")
 		)
-		(model "${KICAD8_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-323.wrl"
+		(model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-323.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -23953,7 +23943,7 @@
 				)
 			)
 		)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_ebastler_marbastlib/SW_MX6C-K3NB.step"
+		(model "${MYFI_DIR}/Library.model/SW_MX6C-K3NB.step"
 			(offset
 				(xyz -5.46 -0.033 3)
 			)
@@ -24264,7 +24254,7 @@
 			(pintype "passive")
 			(uuid "118c5a7d-857f-4a8c-bb72-02c3eb6ceee8")
 		)
-		(model "${KICAD8_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-323.wrl"
+		(model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-323.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -24575,7 +24565,7 @@
 			(pintype "passive")
 			(uuid "dc91ffdf-5bb2-41cc-90fc-8cf1b26bd3b7")
 		)
-		(model "${KICAD8_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-323.wrl"
+		(model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-323.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -24861,7 +24851,7 @@
 				)
 			)
 		)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_ebastler_marbastlib/SW_MX6C-K3NB.step"
+		(model "${MYFI_DIR}/Library.model/SW_MX6C-K3NB.step"
 			(offset
 				(xyz -5.46 -0.033 3)
 			)
@@ -25147,7 +25137,7 @@
 				)
 			)
 		)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_ebastler_marbastlib/SW_MX6C-K3NB.step"
+		(model "${MYFI_DIR}/Library.model/SW_MX6C-K3NB.step"
 			(offset
 				(xyz -5.46 -0.033 3)
 			)
@@ -25433,7 +25423,7 @@
 				)
 			)
 		)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_ebastler_marbastlib/SW_MX6C-K3NB.step"
+		(model "${MYFI_DIR}/Library.model/SW_MX6C-K3NB.step"
 			(offset
 				(xyz -5.46 -0.033 3)
 			)
@@ -25744,7 +25734,7 @@
 			(pintype "passive")
 			(uuid "d21f5400-bcaf-41c4-ac07-bce16746dce3")
 		)
-		(model "${KICAD8_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-323.wrl"
+		(model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-323.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -26055,7 +26045,7 @@
 			(pintype "passive")
 			(uuid "83a1e6d6-6636-4204-8761-10269cc55cd0")
 		)
-		(model "${KICAD8_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-323.wrl"
+		(model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-323.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -26341,7 +26331,7 @@
 				)
 			)
 		)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_ebastler_marbastlib/SW_MX6C-K3NB.step"
+		(model "${MYFI_DIR}/Library.model/SW_MX6C-K3NB.step"
 			(offset
 				(xyz -5.46 -0.033 3)
 			)
@@ -26555,7 +26545,7 @@
 			(pintype "passive")
 			(uuid "4ad4fb5b-70e2-4f6f-b008-055b8cb8a4b4")
 		)
-		(model "${KICAD8_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.wrl"
+		(model "${KICAD10_3DMODEL_DIR}/Resistor_SMD.3dshapes/R_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -26866,7 +26856,7 @@
 			(pintype "passive")
 			(uuid "aa4a3636-a6e3-4f69-9bba-fdfaa1f16f06")
 		)
-		(model "${KICAD8_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-323.wrl"
+		(model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-323.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -27270,7 +27260,7 @@
 				)
 			)
 		)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_ebastler_marbastlib/SW_MX6C-K3NB.step"
+		(model "${MYFI_DIR}/Library.model/SW_MX6C-K3NB.step"
 			(offset
 				(xyz -5.46 -0.033 3)
 			)
@@ -27556,7 +27546,7 @@
 				)
 			)
 		)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_ebastler_marbastlib/SW_MX6C-K3NB.step"
+		(model "${MYFI_DIR}/Library.model/SW_MX6C-K3NB.step"
 			(offset
 				(xyz -5.46 -0.033 3)
 			)
@@ -27867,7 +27857,7 @@
 			(pintype "passive")
 			(uuid "38a81ab0-1f02-484d-8ae7-acf3fcd74820")
 		)
-		(model "${KICAD8_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-323.wrl"
+		(model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-323.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -28296,7 +28286,7 @@
 			(pintype "passive")
 			(uuid "4043cb02-4fbe-4c98-a327-4e17f71e1dc5")
 		)
-		(model "${KICAD8_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-323.wrl"
+		(model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-323.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -28607,7 +28597,7 @@
 			(pintype "passive")
 			(uuid "26313c7a-9463-464d-87c3-a78694129874")
 		)
-		(model "${KICAD8_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-323.wrl"
+		(model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-323.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -29036,7 +29026,7 @@
 			(pintype "passive")
 			(uuid "fd4fe601-f8d5-4fb9-984e-3770c9508de2")
 		)
-		(model "${KICAD8_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23-6.wrl"
+		(model "${KICAD10_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-23-6.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -29322,7 +29312,7 @@
 				)
 			)
 		)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_ebastler_marbastlib/SW_MX6C-K3NB.step"
+		(model "${MYFI_DIR}/Library.model/SW_MX6C-K3NB.step"
 			(offset
 				(xyz -5.46 -0.033 3)
 			)
@@ -29726,7 +29716,7 @@
 				)
 			)
 		)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_ebastler_marbastlib/SW_MX6C-K3NB.step"
+		(model "${MYFI_DIR}/Library.model/SW_MX6C-K3NB.step"
 			(offset
 				(xyz -5.46 -0.033 3)
 			)
@@ -30012,7 +30002,7 @@
 				)
 			)
 		)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_ebastler_marbastlib/SW_MX6C-K3NB.step"
+		(model "${MYFI_DIR}/Library.model/SW_MX6C-K3NB.step"
 			(offset
 				(xyz -5.46 -0.033 3)
 			)
@@ -30298,7 +30288,7 @@
 				)
 			)
 		)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_ebastler_marbastlib/SW_MX6C-K3NB.step"
+		(model "${MYFI_DIR}/Library.model/SW_MX6C-K3NB.step"
 			(offset
 				(xyz -5.46 -0.033 3)
 			)
@@ -30584,7 +30574,7 @@
 				)
 			)
 		)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_ebastler_marbastlib/SW_MX6C-K3NB.step"
+		(model "${MYFI_DIR}/Library.model/SW_MX6C-K3NB.step"
 			(offset
 				(xyz -5.46 -0.033 3)
 			)
@@ -30870,7 +30860,7 @@
 				)
 			)
 		)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_ebastler_marbastlib/SW_MX6C-K3NB.step"
+		(model "${MYFI_DIR}/Library.model/SW_MX6C-K3NB.step"
 			(offset
 				(xyz -5.46 -0.033 3)
 			)
@@ -31181,7 +31171,7 @@
 			(pintype "passive")
 			(uuid "f1f1963a-0caa-4c07-8a78-4b40a055a150")
 		)
-		(model "${KICAD8_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-323.wrl"
+		(model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-323.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -31492,7 +31482,7 @@
 			(pintype "passive")
 			(uuid "5814664f-c64c-4230-8b3d-260e7f27d3d5")
 		)
-		(model "${KICAD8_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-323.wrl"
+		(model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-323.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -31921,7 +31911,7 @@
 			(pintype "passive")
 			(uuid "68f9099b-2495-4198-91f0-6ec604d90709")
 		)
-		(model "${KICAD8_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-323.wrl"
+		(model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-323.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -32207,7 +32197,7 @@
 				)
 			)
 		)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_ebastler_marbastlib/SW_MX6C-K3NB.step"
+		(model "${MYFI_DIR}/Library.model/SW_MX6C-K3NB.step"
 			(offset
 				(xyz -5.46 -0.033 3)
 			)
@@ -32518,7 +32508,7 @@
 			(pintype "passive")
 			(uuid "d7dee8a0-0808-4e4e-96a2-8dc203ce80f6")
 		)
-		(model "${KICAD8_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-323.wrl"
+		(model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-323.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -32732,7 +32722,7 @@
 			(pintype "passive")
 			(uuid "ad6e1bd8-1d4a-4e9f-ac94-1a69118775ee")
 		)
-		(model "${KICAD8_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.wrl"
+		(model "${KICAD10_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0402_1005Metric.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -33043,7 +33033,7 @@
 			(pintype "passive")
 			(uuid "597b079d-b861-4115-9775-6645283e3862")
 		)
-		(model "${KICAD8_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-323.wrl"
+		(model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-323.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -33354,7 +33344,7 @@
 			(pintype "passive")
 			(uuid "28b632b1-0f79-48ca-8963-54cd7afe85e1")
 		)
-		(model "${KICAD8_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-323.wrl"
+		(model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-323.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -33640,7 +33630,7 @@
 				)
 			)
 		)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_ebastler_marbastlib/SW_MX6C-K3NB.step"
+		(model "${MYFI_DIR}/Library.model/SW_MX6C-K3NB.step"
 			(offset
 				(xyz -5.46 -0.033 3)
 			)
@@ -33926,7 +33916,7 @@
 				)
 			)
 		)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_ebastler_marbastlib/SW_MX6C-K3NB.step"
+		(model "${MYFI_DIR}/Library.model/SW_MX6C-K3NB.step"
 			(offset
 				(xyz -5.46 -0.033 3)
 			)
@@ -34237,7 +34227,7 @@
 			(pintype "passive")
 			(uuid "3ecb5abc-8e3a-4d85-8eaa-17b6e05eb0fc")
 		)
-		(model "${KICAD8_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-323.wrl"
+		(model "${KICAD10_3DMODEL_DIR}/Diode_SMD.3dshapes/D_SOD-323.step"
 			(offset
 				(xyz 0 0 0)
 			)
@@ -34641,7 +34631,7 @@
 				)
 			)
 		)
-		(model "${KICAD8_3RD_PARTY}/3dmodels/com_github_ebastler_marbastlib/SW_MX6C-K3NB.step"
+		(model "${MYFI_DIR}/Library.model/SW_MX6C-K3NB.step"
 			(offset
 				(xyz -5.46 -0.033 3)
 			)
